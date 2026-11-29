@@ -13,3 +13,7 @@ Unresolved primary links remain visible in the verification queue. Do not invent
 New entries need not have profiles. Profiles additionally require name, summary, interface, caveat, tags and evidence. Existing research and industry presentation fields are retained for website compatibility. Additional provenance fields may document the import or correction.
 
 Contributions of original editorial content are offered under the reuse terms in README.md; utility code is MIT licensed. Contributors must have the right to submit their material.
+
+## Publication dates
+
+Record `publicationDate` and its primary `publicationDateSource` when verified. Use the first public preprint date when available, otherwise the publication date, preserving day, month or year precision. Keep the citation's `year` independently: proceedings publication may follow a preprint. Never use a discovery or verification date as a publication date. Reusing previously reviewed metadata does not advance `verifiedDate`.
